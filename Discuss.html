@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Discussion Portal</title>
+  <link rel="stylesheet" href="Discuss.css">
+</head>
+<body>
+
+<h1 class="header">Discussion Portal</h1>
+
+<div class="container">
+
+  
+  <div class="left">
+    <button id="newQuestionBtn">New Question Form</button>
+    <input type="text" id="search" placeholder="search questions...">
+
+    <ul id="questionList"></ul>
+  </div>
+
+ 
+  <div class="right" id="rightPanel">
+
+    
+    <div id="questionForm">
+      <h2>Welcome to Discussion Portal !</h2>
+      <input type="text" id="title" placeholder="Subject" required>
+      <textarea id="question" placeholder="Question" required></textarea>
+      <button id="submitQuestion">Submit</button>
+    </div>
+
+    <!-- QUESTION DETAILS -->
+    <div id="questionDetails" class="hidden">
+      <h3 id="displayTitle"></h3>
+      <p id="displayQuestion"></p>
+      <button id="resolveBtn">Resolve</button>
+
+      <h4>Responses</h4>
+      <div id="responses"></div>
+
+      <h4>Add Response</h4>
+      <input type="text" id="name" placeholder="Enter Name">
+      <textarea id="comment" placeholder="Enter Comment"></textarea>
+      <button id="submitResponse">Submit</button>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="Discuss.js"></script>
+</body>
+</html>
